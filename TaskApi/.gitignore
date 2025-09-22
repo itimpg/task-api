@@ -1,0 +1,28 @@
+
+
+
+# Ignore bin and obj folders
+bin/
+obj/
+
+# Ignore SQLite database file
+taskapi.db
+
+# Ignore migration files
+Migrations/*.cs
+
+# Ignore user secrets
+secrets.json
+
+# Ignore Visual Studio Code files
+.vscode/
+
+# Ignore IDE-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Ignore macOS system files
+.DS_Store
+
